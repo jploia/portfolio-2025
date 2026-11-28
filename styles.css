@@ -60,6 +60,11 @@ header {
     padding-left: 2rem;
 }
 
+h1 {
+    font-size: medium;
+    font-weight:900;
+}
+
 .setmargin {
     margin: 0 2rem 2rem 2rem;
 }
@@ -69,6 +74,7 @@ header {
     background: white;
     padding: .25rem .25rem 1.25rem .25rem;
     filter:drop-shadow();
+    max-width: 3.5rem;
 }
 
 .typo {
