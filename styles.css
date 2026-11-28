@@ -19,7 +19,7 @@ body {
     font-family: NDS12, monospace;
     font-size: smaller;
     /* background-color: rgb(230, 225, 255); */
-    background-color: rgb(205, 191, 238);
+    background-color: rgb(207, 194, 238);
     display: flex;
     border-radius: 2rem;
     border: 1px solid rgb(89, 1, 162);
@@ -56,12 +56,19 @@ header {
     font-weight: bold;
     display: flex;
     border-radius: 2rem;
-    border: 1px solid rgb(89, 1, 162) outset;
+    border: solid rgb(89, 1, 162) outset;
     padding-left: 2rem;
 }
 
 .setmargin {
     margin: 0 2rem 2rem 2rem;
+}
+
+.polaroid {
+    border-radius: 2px;
+    background: white;
+    padding: .25rem .25rem 1.25rem .25rem;
+    filter:drop-shadow();
 }
 
 .typo {
