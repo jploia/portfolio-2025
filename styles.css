@@ -94,6 +94,12 @@ footer {
     gap: 0.5rem;
 }
 
+.designs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 /* FALLING SNOWFLAKE CODE */
 @-webkit-keyframes snowflakes-fall {
 		0% {
